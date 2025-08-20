@@ -1,0 +1,44 @@
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.p-button {
+  background-color: #4f46e5 !important; 
+  border: none !important;
+  color: white !important;
+}
+
+.p-button:hover {
+  background-color: #4338ca !important; 
+}
+
+.p-button-success {
+  background-color: #22c55e !important; 
+}
+.p-button-danger {
+  background-color: #ef4444 !important;
+}
+.p-button-warning {
+  background-color: #f59e0b !important;
+}
+.p-inputtext.p-invalid {
+  border-color: #ef4444 !important; 
+  background-color: #fef2f2 !important;
+}
+.p-inputtext.p-invalid:focus {
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2) !important;
+  border-color: #ef4444 !important;
+}
+
+.p-inputtext {
+  background-color: white !important;
+  border: 1px solid #d1d5db !important;
+  color: black !important;
+}
+
+.p-inputtext:focus {
+  border-color: #4f46e5 !important; 
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2) !important;
+}
